@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and help
+    url: https://github.com/orgs/Phorepoc/discussions/categories/q-a
+    about: Ask how to build, run or use Phorepoc.
+  - name: Ideas and projects built on Phorepoc
+    url: https://github.com/orgs/Phorepoc/discussions
+    about: Proposals, ports and show-and-tell.
