@@ -22,7 +22,7 @@ Phorepoc is the whole project around it: the operating system, the tools to buil
 
 <p align="center">
   <img src="phone.png" width="760" alt="Phorepoc OS on a PinePhone: the home screen, the Menu, Applications and Calculator">
-  <br><sub>Phorepoc OS on a PinePhone, in the built-in Haze theme.</sub>
+  <br><sub>Phorepoc OS on a PinePhone, in the built-in Etesian theme.</sub>
 </p>
 
 <table>
@@ -65,11 +65,11 @@ Phorepoc is the whole project around it: the operating system, the tools to buil
   </tr>
   <tr>
     <td><img src="img/catalogue-web-phone.png" width="220" alt="The Catalogue website on a phone"></td>
-    <td><img src="img/catalogue-web-listing.png" width="560" alt="A Catalogue listing: the WebKit web engine, its ARM and x32 files with their SHA-256"></td>
+    <td><img src="img/catalogue-web-listing.png" width="560" alt="A Catalogue listing: Etesian, with its pictures"></td>
   </tr>
   <tr>
     <td align="center"><sub>The website on a phone.</sub></td>
-    <td align="center"><sub>A listing, with each file's SHA-256.</sub></td>
+    <td align="center"><sub>A listing, with pictures and each file's SHA-256.</sub></td>
   </tr>
 </table>
 
@@ -114,7 +114,7 @@ Title screens and menus of commercial Symbian^3 games running natively on the Pi
 
 Phorepoc OS starts with the Symbian^3 interface. Other shells install from Catalogue and are chosen in Settings, Device, UI shell.
 
-- [**etesian-ui**](https://github.com/Phorepoc/etesian-ui): a home screen, app grid and open-apps view for the Symbian^3 UI, styled in the Etesian design language (the N9's look, re-envisioned).
+- [**etesian-ui**](https://github.com/Phorepoc/etesian-ui): a home screen, lock screen and its own phone, messages, calendar and feeds for the Symbian^3 UI, styled in the Etesian design language (the N9's look, re-envisioned).
 - [**hildon-ui**](https://github.com/Phorepoc/hildon-ui) [![release](https://img.shields.io/github/v/release/Phorepoc/hildon-ui?label=)](https://github.com/Phorepoc/hildon-ui/releases/latest): the Maemo / Leste Hildon widgets and home and status plug-ins, on [**gtk-symbian**](https://github.com/Phorepoc/gtk-symbian) [![release](https://img.shields.io/github/v/release/Phorepoc/gtk-symbian?label=)](https://github.com/Phorepoc/gtk-symbian/releases/latest) (GTK 2), [**glib-symbian**](https://github.com/Phorepoc/glib-symbian) [![release](https://img.shields.io/github/v/release/Phorepoc/glib-symbian?label=)](https://github.com/Phorepoc/glib-symbian/releases/latest) and [**dbus-symbian**](https://github.com/Phorepoc/dbus-symbian) [![release](https://img.shields.io/github/v/release/Phorepoc/dbus-symbian?label=)](https://github.com/Phorepoc/dbus-symbian/releases/latest), with the [**hildon-theme-alpha**](https://github.com/Phorepoc/hildon-theme-alpha) [![release](https://img.shields.io/github/v/release/Phorepoc/hildon-theme-alpha?label=)](https://github.com/Phorepoc/hildon-theme-alpha/releases/latest) theme.
 - [**orbit-ui**](https://github.com/Phorepoc/orbit-ui) [![release](https://img.shields.io/github/v/release/Phorepoc/orbit-ui?label=)](https://github.com/Phorepoc/orbit-ui/releases/latest): Orbit, the Hb interface and Qt home screen of Symbian^4, published in 2010 and never shipped on a phone. On the PC edition for now.
 - [**clutter-symbian**](https://github.com/Phorepoc/clutter-symbian): Clutter and Cogl on OpenGL ES. The libraries build and a test program draws a Clutter stage; not released yet.
@@ -127,6 +127,12 @@ Phorepoc OS starts with the Symbian^3 interface. Other shells install from Catal
   <tr>
     <td align="center"><sub>The Symbian^3 Applications folder, landscape, on the PC edition.</sub></td>
     <td align="center"><sub>Terminal, the developer shell, on the PC edition.</sub></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="shots/etesian.png" width="760" alt="Etesian on a PinePhone: the lock screen, the applications, the open apps and the events"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><sub>Etesian on a PinePhone: lock screen, applications, open apps and events.</sub></td>
   </tr>
 </table>
 
