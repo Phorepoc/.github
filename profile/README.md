@@ -121,7 +121,7 @@ Phorepoc OS starts with the Symbian^3 interface. Other shells install from Catal
 
 <table>
   <tr>
-    <td><img src="shots/applications.png" width="380" alt="The Symbian^3 Applications folder in landscape: Camera, Terminal, FM Radio, Browser, Catalogue, Photo Browser"></td>
+    <td><img src="shots/applications.png" width="380" alt="The Symbian^3 Applications folder in landscape: Calculator, Clock, Notepad, Recorder, Search, Logs, Camera, Pebble"></td>
     <td><img src="shots/terminal.png" width="380" alt="The Terminal app running the Symbian shell"></td>
   </tr>
   <tr>
